@@ -1,1 +1,4 @@
-# El-efecto-de-la-inteligencia-artificial-en-la-educaci-n-4.0-c-mo-transforma-el-aprendizaje-
+# El-efecto-de-la-inteligencia-artificial-en-la-educación-4.0-cómo-transforma-el-aprendizaje-
+La inclusión de la inteligencia artificial (IA) en el sector educativo hizo cambiar las estrategias de enseñanza y aprendizaje. Con este avance hacia una nueva era educativa, se presenta como un recurso para mejorar el trabajo de los estudiantes y docentes.
+Esta revolución, que representa un elemento de la educación 4.0, no tiene la finalidad de reemplazar a los educadores, sino de empoderarlos para crear un ambiente más inclusivo, personalizado y eficaz. Uno de los beneficios primordiales de la inteligencia artificial en el ámbito educativo es su capacidad para reducir la carga administrativa de los educadores, lo que les posibilita dedicar un mayor tiempo a la enseñanza personalizada.
+Con la automatización de tareas reiterativas, como la corrección de exámenes o la gestión de tareas administrativas, los educadores pueden enfocarse en lo que llevan a cabo con mayor eficacia: interactuar directamente con los estudiantes, atender inquietudes y fomentar un aprendizaje.
